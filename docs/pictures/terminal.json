@@ -1,0 +1,8 @@
+{"kind": "terminal", "title": "my-app — zsh", "label": "A terminal: make release prints the heading Build release, two passed steps, a running step and a frame that sums up with dist/App.dmg",
+ "lines": [["command", "make release"], ["output", "Build  release"],
+  ["result", " ✔ Compiled  12.4 s"], ["result", " ✔ Signed  Developer ID"],
+  ["note", " › Packing the disk image"],
+  ["output", " ╭────────────────╮"],
+  ["output", [["output", " │ "], ["result", "✔ Built"], ["output", "        │"]]],
+  ["output", " │   dist/App.dmg │"],
+  ["output", " ╰────────────────╯"]]}
